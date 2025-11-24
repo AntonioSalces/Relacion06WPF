@@ -1,0 +1,15 @@
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\bin\Debug\Relacion06_Ejercicio01.exe.config
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\bin\Debug\Relacion06_Ejercicio01.exe
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\bin\Debug\Relacion06_Ejercicio01.pdb
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01.csproj.AssemblyReference.cache
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\MainWindow.g.cs
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\App.g.cs
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01_MarkupCompile.cache
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01_MarkupCompile.lref
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\MainWindow.baml
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01.g.resources
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01.Properties.Resources.resources
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01.csproj.GenerateResource.cache
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01.csproj.CoreCompileInputs.cache
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01.exe
+C:\Users\asalalc1312\Documents\repos\Relacion06\Relacion06_Ejercicio01\Relacion06_Ejercicio01\obj\Debug\Relacion06_Ejercicio01.pdb
