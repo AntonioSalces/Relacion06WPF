@@ -1,0 +1,13 @@
+﻿<Window x:Class="Relacion06_Ejercicio05.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Relacion06_Ejercicio05"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox Name="txtEdad" Width="150" Height="30" VerticalAlignment="Top" ToolTip="Introduce tu edad en números" />
+        <Button Content="Validar" Width="100" Height="30" VerticalAlignment="Center" HorizontalAlignment="Center" Click="btnValidar_Click" />
+    </Grid>
+</Window>

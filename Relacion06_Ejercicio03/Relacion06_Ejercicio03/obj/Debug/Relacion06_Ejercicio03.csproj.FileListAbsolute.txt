@@ -1,0 +1,15 @@
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\bin\Debug\Relacion06_Ejercicio03.exe.config
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\bin\Debug\Relacion06_Ejercicio03.exe
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\bin\Debug\Relacion06_Ejercicio03.pdb
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03.csproj.AssemblyReference.cache
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\MainWindow.g.cs
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\App.g.cs
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03_MarkupCompile.cache
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03_MarkupCompile.lref
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\MainWindow.baml
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03.g.resources
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03.Properties.Resources.resources
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03.csproj.GenerateResource.cache
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03.csproj.CoreCompileInputs.cache
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03.exe
+C:\Users\anton\Documents\repos\Propios\cs\Relacion06_Ejercicio03\Relacion06_Ejercicio03\obj\Debug\Relacion06_Ejercicio03.pdb
